@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfólio de José Iago da Silva Lima - Engenheiro de Software e Desenvolvedor Java Backend">
+    <title>José Iago da Silva Lima | Desenvolvedor Backend</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💼</text></svg>">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Voltar ao topo">
+        <i class="ri-arrow-up-line"></i>
+    </button>
+
+    <!-- Header/Navbar -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#home" class="nav__logo">
+                <span class="logo-icon">{ JI }</span>
+            </a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#sobre" class="nav__link">Sobre</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#experiencia" class="nav__link">Experiência</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#skills" class="nav__link">Skills</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#projetos" class="nav__link">Projetos</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contato" class="nav__link">Contato</a>
+                    </li>
+                </ul>
+                <div class="nav__close" id="nav-close">
+                    <i class="ri-close-line"></i>
+                </div>
+            </div>
+
+            <div class="nav__toggle" id="nav-toggle">
+                <i class="ri-menu-line"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <div class="hero__container container">
+                <div class="hero__content">
+                    <div class="hero__greeting">
+                        <span class="hero__wave">👋</span>
+                        <span class="hero__text">Olá, eu sou</span>
+                    </div>
+                    <h1 class="hero__name">José Iago da Silva Lima</h1>
+                    <p class="hero__title">
+                        <span class="gradient-text">Engenheiro de Software</span>
+                        <span class="separator">|</span>
+                        <span class="gradient-text">Desenvolvedor Java Backend</span>
+                    </p>
+                    <p class="hero__description">
+                        Desenvolvedor focado em Java, Spring Boot, APIs REST e microsserviços,
+                        com experiência em sustentação e otimização de sistemas web.
+                    </p>
+
+                    <div class="hero__buttons">
+                        <a href="#projetos" class="btn btn--primary">
+                            <i class="ri-code-s-slash-line"></i>
+                            Ver Projetos
+                        </a>
+                        <a href="#contato" class="btn btn--secondary">
+                            <i class="ri-mail-send-line"></i>
+                            Contato
+                        </a>
+                        <a href="./assets/cv/CV_Iago_Lima.pdf" class="btn btn--outline" download>
+                            <i class="ri-download-line"></i>
+                            Download CV
+                        </a>
+                    </div>
+
+                    <div class="hero__social">
+                        <a href="https://github.com/IagoLSJ" target="_blank" class="social-link" aria-label="GitHub">
+                            <i class="ri-github-fill"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/limaiago/" target="_blank"
+                            class="social-link" aria-label="LinkedIn">
+                            <i class="ri-linkedin-box-fill"></i>
+                        </a>
+                        <a href="mailto:iagodevcontato@gmail.com" class="social-link" aria-label="Email">
+                            <i class="ri-mail-fill"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scroll Down Indicator -->
+            <div class="scroll-down">
+                <i class="ri-arrow-down-line"></i>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="sobre">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__subtitle">Conheça mais</span>
+                    <h2 class="section__title">Sobre Mim</h2>
+                </div>
+
+                <div class="about__content">
+                    <div class="about__text">
+                        <p class="about__paragraph">
+                            Sou um profissional apaixonado por tecnologia e desenvolvimento de software,
+                            com foco em criar soluções escaláveis e eficientes utilizando Java e Spring Boot.
+                        </p>
+                        <p class="about__paragraph">
+                            Ao longo da minha carreira, tenho trabalhado com arquitetura de microsserviços,
+                            desenvolvimento de APIs REST e integração de sistemas complexos. Minha experiência
+                            abrange desde a construção de funcionalidades do zero até a sustentação e otimização
+                            de aplicações em produção.
+                        </p>
+                        <p class="about__paragraph">
+                            Acredito fortemente na importância de código limpo, boas práticas de desenvolvimento
+                            e trabalho em equipe. Estou sempre buscando aprender novas tecnologias e metodologias
+                            para entregar as melhores soluções possíveis.
+                        </p>
+                    </div>
+
+                    <div class="about__stats">
+                        <div class="stat-card">
+                            <i class="ri-code-s-slash-line stat-card__icon"></i>
+                            <h3 class="stat-card__number">3+</h3>
+                            <p class="stat-card__label">Anos de Experiência</p>
+                        </div>
+                        <div class="stat-card">
+                            <i class="ri-briefcase-4-line stat-card__icon"></i>
+                            <h3 class="stat-card__number">10+</h3>
+                            <p class="stat-card__label">Projetos Concluídos</p>
+                        </div>
+                        <div class="stat-card">
+                            <i class="ri-terminal-box-line stat-card__icon"></i>
+                            <h3 class="stat-card__number">15+</h3>
+                            <p class="stat-card__label">Tecnologias</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="experience section" id="experiencia">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__subtitle">Minha trajetória</span>
+                    <h2 class="section__title">Experiência Profissional</h2>
+                </div>
+
+                <div class="experience__timeline">
+                    <!-- Experience Card 1 -->
+                    <div class="exp-card">
+                        <div class="exp-card__icon">
+                            <i class="ri-building-line"></i>
+                        </div>
+                        <div class="exp-card__content">
+                            <span class="exp-card__period">Dez/2024 - Mai/2025</span>
+                            <h3 class="exp-card__title">Desenvolvedor Fullstack Jr</h3>
+                            <p class="exp-card__company">Casa Almeida</p>
+                            <ul class="exp-card__list">
+                                <li>
+                                    <strong>Otimização de Dados:</strong> Implementação de algoritmos para processamento
+                                    de Big Data (+100k registros), melhorando a velocidade de resposta em 30%.
+                                </li>
+                                <li>
+                                    <strong>Suporte e Manutenção:</strong> Atuação direta na correção de bugs críticos e
+                                    sustentação de sistemas utilizando Fastify e Vue.js 3, garantindo SLA de
+                                    disponibilidade.
+                                </li>
+                                <li>
+                                    <strong>Desenvolvimento de Interfaces:</strong> Criação de componentes modulares
+                                    focados em UX/UI, reduzindo o tempo de entrega de novas features.
+                                </li>
+                            </ul>
+                            <div class="exp-card__tech">
+                                <span class="tech-tag">Fastify</span>
+                                <span class="tech-tag">Vue.js</span>
+                                <span class="tech-tag">PostgreSQL</span>
+                                <span class="tech-tag">Git</span>
+                                <span class="tech-tag">Docker</span>
+                                <span class="tech-tag">TypeScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience Card 2 -->
+                    <div class="exp-card">
+                        <div class="exp-card__icon">
+                            <i class="ri-graduation-cap-line"></i>
+                        </div>
+                        <div class="exp-card__content">
+                            <span class="exp-card__period"> Fev/2024 – Fev/2025</span>
+                            <h3 class="exp-card__title">Estagiário Desenvolvedor</h3>
+                            <p class="exp-card__company">NPI UFC</p>
+                            <ul class="exp-card__list">
+                                <li>
+                                    <strong>Desenvolvimento Java:</strong> Arquitetura de microsserviços com Spring Boot
+                                    para sistemas institucionais de alta demanda.
+                                </li>
+                                <li>
+                                    <strong>Redução de Dívida Técnica:</strong> Manutenção preventiva e modernização de
+                                    softwares legados, aplicando boas práticas de Clean Code e Gitflow.
+                                </li>
+                                <li>
+                                    <strong>Integração de Sistemas:</strong> Desenvolvimento de front-end dinâmico em
+                                    Vue.js e integração com APIs complexas.
+                                </li>
+                            </ul>
+                            <div class="exp-card__tech">
+                                <span class="tech-tag">Java</span>
+                                <span class="tech-tag">Spring</span>
+                                <span class="tech-tag">PostgreSQL</span>
+                                <span class="tech-tag">Git</span>
+                                <span class="tech-tag">Vue.js</span>
+                                <span class="tech-tag">Docker</span>
+                                <span class="tech-tag">TypeScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience Card 3 -->
+                    <div class="exp-card">
+                        <div class="exp-card__icon">
+                            <i class="ri-shopping-cart-line"></i>
+                        </div>
+                        <div class="exp-card__content">
+                            <span class="exp-card__period">AGO/2022 - JAN/2023</span>
+                            <h3 class="exp-card__title">Backend Developer</h3>
+                            <p class="exp-card__company">Shopmart</p>
+                            <ul class="exp-card__list">
+                                <li>
+                                    <strong>Desenvolvimento de APIs com Nest.js & TypeScript:</strong> Arquitetura e
+                                    implementação de backends escaláveis utilizando o framework Nest.js, aplicando
+                                    princípios de Injeção de Dependência e Modularidade para garantir alta manutenção do
+                                    código.
+                                </li>
+                                <li>
+                                    <strong>Infraestrutura e Conteinerização:</strong> Utilização de Docker para
+                                    isolamento de ambientes e orquestração de bancos de dados PostgreSQL, otimizando o
+                                    fluxo de desenvolvimento local e deploy.
+                                </li>
+                                <li>
+                                    <strong>Versionamento e Colaboração:</strong> Gestão de ciclo de vida de código com
+                                    Git, aplicando boas práticas de branching e commits semânticos para projetos em
+                                    equipe.
+                                </li>
+                            </ul>
+                            <div class="exp-card__tech">
+                                <span class="tech-tag">NestJS</span>
+                                <span class="tech-tag">TypeScript</span>
+                                <span class="tech-tag">PostgreSQL</span>
+                                <span class="tech-tag">Docker</span>
+                                <span class="tech-tag">Git</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills section" id="skills">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__subtitle">Minhas competências</span>
+                    <h2 class="section__title">Habilidades Técnicas</h2>
+                </div>
+
+                <div class="skills__grid">
+                    <!-- Languages -->
+                    <div class="skill-category">
+                        <div class="skill-category__header">
+                            <i class="ri-code-line"></i>
+                            <h3>Linguagens</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag"><i class="ri-java-line"></i> Java (8, 11, 17+)</span>
+                            <span class="skill-tag"><i class="ri-javascript-line"></i> TypeScript</span>
+                            <span class="skill-tag"><i class="ri-javascript-line"></i> JavaScript (ES6+)</span>
+                            <span class="skill-tag"><i class="ri-database-2-line"></i> SQL</span>
+                            <span class="skill-tag"><i class="ri-code-s-slash-line"></i> Python</span>
+                        </div>
+                    </div>
+
+                    <!-- Backend & Frameworks -->
+                    <div class="skill-category">
+                        <div class="skill-category__header">
+                            <i class="ri-server-line"></i>
+                            <h3>Backend & Frameworks</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag"><i class="ri-leaf-line"></i> Spring Boot</span>
+                            <span class="skill-tag"><i class="ri-database-line"></i> Spring Data JPA</span>
+                            <span class="skill-tag"><i class="ri-server-line"></i> Hibernate</span>
+                            <span class="skill-tag"><i class="ri-npmjs-line"></i> Nest.js</span>
+                            <span class="skill-tag"><i class="ri-nodejs-line"></i> Node.js</span>
+                            <span class="skill-tag"><i class="ri-flashlight-line"></i> Fastify</span>
+                            <span class="skill-tag"><i class="ri-flask-line"></i> Flask</span>
+                        </div>
+                    </div>
+
+                    <!-- Frontend & Web Design -->
+                    <div class="skill-category">
+                        <div class="skill-category__header">
+                            <i class="ri-layout-line"></i>
+                            <h3>Frontend & Web</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag"><i class="ri-vuejs-line"></i> Vue.js (2/3)</span>
+                            <span class="skill-tag"><i class="ri-reactjs-line"></i> React</span>
+                            <span class="skill-tag"><i class="ri-nextjs-line"></i> Next.js</span>
+                            <span class="skill-tag"><i class="ri-html5-line"></i> HTML5</span>
+                            <span class="skill-tag"><i class="ri-css3-line"></i> CSS3</span>
+                            <span class="skill-tag"><i class="ri-smartphone-line"></i> Design Responsivo</span>
+                        </div>
+                    </div>
+
+                    <!-- Databases -->
+                    <div class="skill-category">
+                        <div class="skill-category__header">
+                            <i class="ri-database-2-line"></i>
+                            <h3>Banco de Dados</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag"><i class="ri-database-line"></i> PostgreSQL</span>
+                            <span class="skill-tag"><i class="ri-database-line"></i> MySQL</span>
+                            <span class="skill-tag"><i class="ri-database-line"></i> MongoDB</span>
+                            <span class="skill-tag"><i class="ri-server-line"></i> Redis (Noções)</span>
+                        </div>
+                    </div>
+
+                    <!-- Architecture & APIs -->
+                    <div class="skill-category">
+                        <div class="skill-category__header">
+                            <i class="ri-share-line"></i>
+                            <h3>Arquitetura & APIs</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag"><i class="ri-mind-map"></i> Microservices</span>
+                            <span class="skill-tag"><i class="ri-global-line"></i> RESTful APIs</span>
+                            <span class="skill-tag"><i class="ri-links-line"></i> Integração de APIs</span>
+                            <span class="skill-tag"><i class="ri-bar-chart-groupped-line"></i> Processamento Dados
+                                (+100k)</span>
+                        </div>
+                    </div>
+
+                    <!-- DevOps & Tools -->
+                    <div class="skill-category">
+                        <div class="skill-category__header">
+                            <i class="ri-tools-fill"></i>
+                            <h3>DevOps & Ferramentas</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag"><i class="ri-docker-line"></i> Docker</span>
+                            <span class="skill-tag"><i class="ri-git-branch-line"></i> Git</span>
+                            <span class="skill-tag"><i class="ri-gitlab-line"></i> GitLab</span>
+                            <span class="skill-tag"><i class="ri-github-fill"></i> GitHub</span>
+                            <span class="skill-tag"><i class="ri-task-line"></i> JIRA</span>
+                        </div>
+                    </div>
+
+                    <!-- Testing & Quality -->
+                    <div class="skill-category">
+                        <div class="skill-category__header">
+                            <i class="ri-test-tube-line"></i>
+                            <h3>Testes & Qualidade</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag"><i class="ri-flask-line"></i> JUnit</span>
+                            <span class="skill-tag"><i class="ri-checkbox-circle-line"></i> Testes Unitários</span>
+                            <span class="skill-tag"><i class="ri-checkbox-multiple-line"></i> Testes de
+                                Integração</span>
+                            <span class="skill-tag"><i class="ri-shield-check-line"></i> Clean Code</span>
+                        </div>
+                    </div>
+
+                    <!-- Methodologies & Soft Skills -->
+                    <div class="skill-category">
+                        <div class="skill-category__header">
+                            <i class="ri-team-line"></i>
+                            <h3>Soft Skills & Ágil</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag"><i class="ri-loop-left-line"></i> Scrum/Kanban</span>
+                            <span class="skill-tag"><i class="ri-lightbulb-line"></i> Resolução de Problemas</span>
+                            <span class="skill-tag"><i class="ri-customer-service-line"></i> Suporte Técnico</span>
+                            <span class="skill-tag"><i class="ri-file-text-line"></i> Documentação</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects section" id="projetos">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__subtitle">Meu trabalho</span>
+                    <h2 class="section__title">Projetos em Destaque</h2>
+                </div>
+
+                <div class="projects__grid">
+                    <!-- Project Card 1 - Example -->
+                    <article class="project-card">
+                        <div class="project-card__image">
+                            <img src="https://via.placeholder.com/600x400/667eea/ffffff?text=Projeto+1" alt="Projeto 1">
+                            <div class="project-card__overlay">
+                                <div class="project-card__links">
+                                    <a href="https://github.com" target="_blank" class="project-link"
+                                        aria-label="GitHub">
+                                        <i class="ri-github-fill"></i>
+                                    </a>
+                                    <a href="#" target="_blank" class="project-link" aria-label="Demo">
+                                        <i class="ri-external-link-line"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">Sistema de Gerenciamento</h3>
+                            <p class="project-card__description">
+                                Sistema completo para gerenciamento de estoque e vendas, com dashboard
+                                interativo e relatórios em tempo real.
+                            </p>
+                            <div class="project-card__tech">
+                                <span class="tech-badge">Spring Boot</span>
+                                <span class="tech-badge">Vue.js</span>
+                                <span class="tech-badge">PostgreSQL</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 2 - Example -->
+                    <article class="project-card">
+                        <div class="project-card__image">
+                            <img src="https://via.placeholder.com/600x400/764ba2/ffffff?text=Projeto+2" alt="Projeto 2">
+                            <div class="project-card__overlay">
+                                <div class="project-card__links">
+                                    <a href="https://github.com" target="_blank" class="project-link"
+                                        aria-label="GitHub">
+                                        <i class="ri-github-fill"></i>
+                                    </a>
+                                    <a href="#" target="_blank" class="project-link" aria-label="Demo">
+                                        <i class="ri-external-link-line"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">API de Microsserviços</h3>
+                            <p class="project-card__description">
+                                Arquitetura de microsserviços para processamento de pedidos, com
+                                integração de sistemas de pagamento e notificações.
+                            </p>
+                            <div class="project-card__tech">
+                                <span class="tech-badge">NestJS</span>
+                                <span class="tech-badge">MongoDB</span>
+                                <span class="tech-badge">Redis</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 3 - Example -->
+                    <article class="project-card">
+                        <div class="project-card__image">
+                            <img src="https://via.placeholder.com/600x400/f093fb/ffffff?text=Projeto+3" alt="Projeto 3">
+                            <div class="project-card__overlay">
+                                <div class="project-card__links">
+                                    <a href="https://github.com" target="_blank" class="project-link"
+                                        aria-label="GitHub">
+                                        <i class="ri-github-fill"></i>
+                                    </a>
+                                    <a href="#" target="_blank" class="project-link" aria-label="Demo">
+                                        <i class="ri-external-link-line"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">Dashboard Analytics</h3>
+                            <p class="project-card__description">
+                                Dashboard para visualização de dados e métricas de negócio, com
+                                gráficos interativos e filtros avançados.
+                            </p>
+                            <div class="project-card__tech">
+                                <span class="tech-badge">React</span>
+                                <span class="tech-badge">FastAPI</span>
+                                <span class="tech-badge">MySQL</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="projects__cta">
+                    <p>Quer ver mais projetos?</p>
+                    <a href="https://github.com" target="_blank" class="btn btn--primary">
+                        <i class="ri-github-fill"></i>
+                        Ver GitHub
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contato">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__subtitle">Vamos conversar</span>
+                    <h2 class="section__title">Entre em Contato</h2>
+                </div>
+
+                <div class="contact__content">
+                    <div class="contact__info">
+                        <p class="contact__description">
+                            Estou sempre aberto a novas oportunidades e colaborações.
+                            Entre em contato através de qualquer um dos canais abaixo!
+                        </p>
+
+                        <div class="contact__cards">
+                            <a href="mailto:iagodevcontato@gmail.com" class="contact-card">
+                                <div class="contact-card__icon">
+                                    <i class="ri-mail-line"></i>
+                                </div>
+                                <div class="contact-card__info">
+                                    <h4>Email</h4>
+                                    <p>iagodevcontato@gmail.com</p>
+                                </div>
+                            </a>
+
+                            <a href="https://linkedin.com/in/limaiago" target="_blank" class="contact-card">
+                                <div class="contact-card__icon">
+                                    <i class="ri-linkedin-box-line"></i>
+                                </div>
+                                <div class="contact-card__info">
+                                    <h4>LinkedIn</h4>
+                                    <p>@limaiago</p>
+                                </div>
+                            </a>
+
+                            <a href="https://github.com/IagoLSJ" target="_blank" class="contact-card">
+                                <div class="contact-card__icon">
+                                    <i class="ri-github-line"></i>
+                                </div>
+                                <div class="contact-card__info">
+                                    <h4>GitHub</h4>
+                                    <p>@IagoLSJ</p>
+                                </div>
+                            </a>
+
+                            <a href="https://wa.me/5585997405852" target="_blank" class="contact-card">
+                                <div class="contact-card__icon">
+                                    <i class="ri-whatsapp-line"></i>
+                                </div>
+                                <div class="contact-card__info">
+                                    <h4>WhatsApp</h4>
+                                    <p>+55 85 99740-5852</p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__info">
+                    <h3 class="footer__name">José Iago da Silva Lima</h3>
+                    <p class="footer__description">Engenheiro de Software | Desenvolvedor Java Backend</p>
+                </div>
+
+                <div class="footer__social">
+                    <a href="https://github.com/IagoLSJ" target="_blank" class="footer__social-link"
+                        aria-label="GitHub">
+                        <i class="ri-github-fill"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/limaiago/" target="_blank" class="footer__social-link"
+                        aria-label="LinkedIn">
+                        <i class="ri-linkedin-box-fill"></i>
+                    </a>
+                    <a href="mailto:iagodevcontato@gmail.com" class="footer__social-link" aria-label="Email">
+                        <i class="ri-mail-fill"></i>
+                    </a>
+                    <a href="https://wa.me/5585997405852" target="_blank" class="footer__social-link"
+                        aria-label="WhatsApp">
+                        <i class="ri-whatsapp-fill"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer__copy">
+                <p>&copy; 2026 José Iago da Silva Lima. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
